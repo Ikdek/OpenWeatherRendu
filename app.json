@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Météo",
+    "slug": "OpenWeatherRendu",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Cette application utilise votre position pour afficher la météo locale."
+      }
+    },
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "backgroundColor": "#0D1421",
+      "resizeMode": "contain"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0D1421",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      },
+      "permissions": [
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Cette application utilise votre position pour afficher la météo locale."
+        }
+      ],
+      "expo-splash-screen"
+    ]
+  }
+}
